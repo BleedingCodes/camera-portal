@@ -1,5 +1,7 @@
 # camera-portal
 
+# *DISCLOSURE: MADE WITH AI*
+
 A self-hosted web portal for RTSP IP cameras: live view, recording, and encrypted credentials, served only on your local modem network.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
@@ -332,7 +334,4 @@ Change these in the source if your setup differs.
 
 MIT License — see [LICENSE](LICENSE).
 
-## Built by MainbyteLabs
-
-Technical documentation and Python tooling for electronics labs and hardware teams.
-https://github.com/MR-MainbyteLabs
+Copyright (c) 2026 Michael Rivera
